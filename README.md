@@ -4,7 +4,7 @@
 
 Turn your everyday desktop into a tiny, living winter scene. Snow drifts across the screen, settles on your windows and taskbar, and reacts to wind, gravity and your mouse. Decorate the scene with pixel-art fir trees, lights and snowmen. Make it your own, then carry on with your work.
 
-[**Download for Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.279/Pixel-Winter-2.1.279-Windows-x64.zip) · [Русская версия](README.ru.md) · [Support the project](https://boosty.to/ncikojima/donate)
+[**Download for Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.280/Pixel-Winter-2.1.280-Windows-x64.zip) · [Русская версия](README.ru.md) · [Support the project](https://boosty.to/ncikojima/donate)
 
 ![Pixel Winter demonstration: snow accumulates on windows and around festive decorations](media/pixel-winter-demo.gif)
 
