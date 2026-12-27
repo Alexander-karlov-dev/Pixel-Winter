@@ -17,7 +17,6 @@ Turn your everyday desktop into a tiny, living winter scene. Snow drifts across 
 - Move decorations, brush snow away, roll snowballs and build snowmen.
 - Add twinkling garlands, festive decorations and a tiny snow-clearing robot.
 - Customize the scene, weather, themes, lighting and performance. Multiple displays are supported.
-- Use English or Russian settings, with automatic language selection.
 
 ## Download and run
 
