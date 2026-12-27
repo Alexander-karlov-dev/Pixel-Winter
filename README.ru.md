@@ -4,7 +4,7 @@
 
 Живой зимний уголок прямо на рабочем столе. Снег падает и накапливается на окнах и панели задач, реагирует на ветер, гравитацию и курсор. Добавляйте пиксельные ёлки, гирлянды и снеговиков, настраивайте атмосферу и продолжайте работать.
 
-[**Скачать для Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases) · [English](README.md) · [Поддержать проект](https://boosty.to/ncikojima/donate)
+[**Скачать для Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.279/Pixel-Winter-2.1.279-Windows-x64.zip) · [English](README.md) · [Поддержать проект](https://boosty.to/ncikojima/donate)
 
 ![Демонстрация Pixel Winter](media/pixel-winter-demo.gif)
 
