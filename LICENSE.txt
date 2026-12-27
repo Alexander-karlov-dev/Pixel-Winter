@@ -1,0 +1,13 @@
+Pixel Winter — Freeware License
+Copyright (c) 2026 Alexander Karlov. All rights reserved, except for the permissions below.
+
+Pixel Winter is distributed as a closed-source application. You may download, install, run, and use the official binary distribution free of charge for personal and professional purposes. Support contributions are optional and do not limit use. You may make backup copies and share the complete, unmodified official archive free of charge with its license and notices intact. Sharing the official download link is encouraged.
+
+You may not sell, rebrand, misrepresent authorship of, or distribute a modified version of the original application without the copyright holder's permission. No right to the private source code is granted. These restrictions do not limit rights that cannot be waived under applicable law.
+
+Bundled third-party components are covered by their own licenses, which are listed in THIRD-PARTY-NOTICES.txt and take precedence for those components. The project name and artwork are not offered under an open-source license by this distribution.
+
+The software is provided as is, without warranties of any kind, to the extent permitted by applicable law. Use is at your own discretion. Nothing in these terms limits any non-waivable consumer rights.
+
+Project author and maintainer: Alexander Karlov
+Official distribution: https://github.com/Alexander-karlov-dev/Pixel-Winter/releases
