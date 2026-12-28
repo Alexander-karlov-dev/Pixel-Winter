@@ -4,7 +4,7 @@
 
 Живой зимний уголок прямо на рабочем столе. Снег падает и накапливается на окнах и панели задач, реагирует на ветер, гравитацию и курсор. Добавляйте пиксельные ёлки, гирлянды и снеговиков, настраивайте атмосферу и продолжайте работать.
 
-[**Скачать для Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.282/Pixel-Winter-2.1.282-Windows-x64.zip) · [**Скачать для Mac**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.282/Pixel-Winter-0.173.0-macOS-Apple-Silicon.zip) · [English](README.md) · [Поддержать проект](https://boosty.to/ncikojima/donate)
+[**Скачать для Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.283/Pixel-Winter-2.1.283-Windows-x64.zip) · [**Скачать для Mac**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.282/Pixel-Winter-0.173.0-macOS-Apple-Silicon.zip) · [English](README.md) · [Поддержать проект](https://boosty.to/ncikojima/donate)
 
 ![Демонстрация Pixel Winter](media/pixel-winter-demo.gif)
 
@@ -14,7 +14,7 @@
 
 - Снег оседает на реальных окнах и панели задач, скатывается с краёв и образует сугробы.
 - Ветер, порывы и естественное движение ветвей; снег постепенно накапливается и осыпается.
-- Можно перемещать украшения, смахивать снег, лепить и бросать снежки, собирать снеговиков.
+- Можно перемещать украшения, смахивать снег, лепить и бросать снежки, собирать снеговиков. Подсказки помогают сразу разместить украшение или отменить перенос.
 - Мигающие гирлянды, новогодний декор и маленький робот-снегоуборщик.
 - Настройки погоды, света, тем и производительности; поддержка нескольких мониторов.
 

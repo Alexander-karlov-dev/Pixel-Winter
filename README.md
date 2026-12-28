@@ -4,7 +4,7 @@
 
 Turn your everyday desktop into a tiny, living winter scene. Snow drifts across the screen, settles on your windows and taskbar, and reacts to wind, gravity and your mouse. Decorate the scene with pixel-art fir trees, lights and snowmen. Make it your own, then carry on with your work.
 
-[**Download for Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.282/Pixel-Winter-2.1.282-Windows-x64.zip) · [**Download for Mac**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.282/Pixel-Winter-0.173.0-macOS-Apple-Silicon.zip) · [Русская версия](README.ru.md) · [Support the project](https://boosty.to/ncikojima/donate)
+[**Download for Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.283/Pixel-Winter-2.1.283-Windows-x64.zip) · [**Download for Mac**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.282/Pixel-Winter-0.173.0-macOS-Apple-Silicon.zip) · [Русская версия](README.ru.md) · [Support the project](https://boosty.to/ncikojima/donate)
 
 ![Pixel Winter demonstration: snow accumulates on windows and around festive decorations](media/pixel-winter-demo.gif)
 
@@ -14,7 +14,7 @@ Turn your everyday desktop into a tiny, living winter scene. Snow drifts across 
 
 - Watch snowfall settle, slide and tumble from real window edges and the taskbar.
 - Enjoy changing wind, gusts, and trees that bend and shed accumulated snow.
-- Move decorations, brush snow away, roll snowballs and build snowmen.
+- Move decorations, brush snow away, roll snowballs and build snowmen. Clear placement and cancellation hints guide new decorations.
 - Add twinkling garlands, festive decorations and a tiny snow-clearing robot.
 - Customize the scene, weather, themes, lighting and performance. Multiple displays are supported.
 
