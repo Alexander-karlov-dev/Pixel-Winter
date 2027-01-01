@@ -4,7 +4,9 @@
 
 Turn your everyday desktop into a tiny, living winter scene. Snow drifts across the screen, settles on your windows and taskbar, and reacts to wind, gravity and your mouse. Decorate the scene with pixel-art fir trees, lights and snowmen. Make it your own, then carry on with your work.
 
-[**Download for Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.331/Pixel-Winter-win-x64.zip) · [**Download for Mac**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.282/Pixel-Winter-0.173.0-macOS-Apple-Silicon.zip) · [Русская версия](README.ru.md) · [Support the project](https://boosty.to/ncikojima/donate)
+[**Download for Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.348/Pixel-Winter-win-x64.zip) · [**Download for Mac**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.282/Pixel-Winter-0.173.0-macOS-Apple-Silicon.zip) · [Русская версия](README.ru.md) · [Support the project](https://boosty.to/ncikojima/donate)
+
+[**What’s new in Windows 2.1.348**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/tag/v2.1.348) — Per-display backgrounds, a live scene editor, decoration history and precise snowfall controls.
 
 ![Pixel Winter demonstration: snow accumulates on windows and around festive decorations](media/pixel-winter-demo.gif)
 
