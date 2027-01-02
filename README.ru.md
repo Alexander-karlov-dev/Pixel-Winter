@@ -4,9 +4,9 @@
 
 Живой зимний уголок прямо на рабочем столе. Снег падает и накапливается на окнах и панели задач, реагирует на ветер, гравитацию и курсор. Добавляйте пиксельные ёлки, гирлянды и снеговиков, настраивайте атмосферу и продолжайте работать.
 
-[**Скачать для Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.349/Pixel-Winter-win-x64.zip) · [**Скачать для Mac**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.282/Pixel-Winter-0.173.0-macOS-Apple-Silicon.zip) · [English](README.md) · [Поддержать проект](https://boosty.to/ncikojima/donate)
+[**Скачать для Windows**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.362/Pixel-Winter-win-x64.zip) · [**Скачать для Mac**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/download/v2.1.282/Pixel-Winter-0.173.0-macOS-Apple-Silicon.zip) · [English](README.md) · [Поддержать проект](https://boosty.to/ncikojima/donate)
 
-[**Что нового в Windows 2.1.349**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/tag/v2.1.349) — Снег точнее следует за окном настроек, виден в прозрачных уголках и раньше скатывается к свободным краям.
+[**Что нового в Windows 2.1.362**](https://github.com/Alexander-karlov-dev/Pixel-Winter/releases/tag/v2.1.362) — Плавнее погода и снег, расширенный редактор фонов и доработанный интерфейс настроек, включая системное скругление окна Windows.
 
 ![Демонстрация Pixel Winter](media/pixel-winter-demo.gif)
 
